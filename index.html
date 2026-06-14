@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forma tu futuro. Cambia tu historia.</title>
+    <meta name="description" content="Empoderando a la próxima generación de profesionales a través de formación práctica y un camino claro hacia la maestría laboral">
+    <link rel="canonical" href="https://politecniconafoem.edu.co/" />
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Politécnico Nafoem",
+      "url": "https://politecniconafoem.edu.co/",
+      "logo": "https://politecniconafoem.edu.co/images/Logo_Nafoem.png",
+      "description": "Programas técnicos laborales de alta calidad en Medellín. Formación práctica, docentes expertos y un camino directo hacia el empleo.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Carrera 45 (El Palo), Nro. 49-51",
+        "addressLocality": "Medellín",
+        "addressCountry": "CO"
+      },
+      "telephone": "+57 604 444 6110"
+    }
+    </script>
+    
+    <!-- Security: Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://lh3.googleusercontent.com https://*.tile.openstreetmap.org; connect-src 'self' https://formspree.io; frame-src 'self' https://maps.google.com;">
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon and Mobile Icon -->
+    <link rel="icon" type="image/png" href="images/Logo_Nafoem.png">
+    <link rel="apple-touch-icon" href="images/Logo_Nafoem.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#f7f9fb",
+                      "surface": "#f7f9fb",
+                      "primary": "#000000",
+                      "secondary": "#006c4a",
+                      "secondary-fixed": "#85f8c4",
+                      "primary-container": "#131b2e",
+                      "primary-fixed": "#dae2fd",
+                      "secondary-container": "#82f5c1",
+                      "tertiary-fixed": "#acedff",
+                      "on-surface": "#191c1e",
+                      "on-surface-variant": "#45464d"
+              },
+              "fontFamily": {
+                      "inter": ["Inter", "sans-serif"]
+              }
+            }
+          }
+        }
+    </script>
+    
+    <style>
+        /* Reemplazo de estilos en línea */
+        .bg-hero {
+            background-image: url('images/estudiantes-nafoem-inicio-1536x512.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .bg-noise {
+            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noise"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noise)"/%3E%3C/svg%3E');
+            background-size: 200px;
+        }
+        .bg-section {
+            background-image: url('images/estudiantes-nafoem-inicio-1536x512.webp');
+        }
+        .bg-about {
+            background-image: url('images/banner-logo-degradado.webp');
+            background-size: cover;
+            background-position: center;
+        }
+        .delay-100 { transition-delay: 0.1s; }
+        .delay-200 { transition-delay: 0.2s; }
+        .delay-300 { transition-delay: 0.3s; }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden font-inter">
+
+    <!-- TopNavBar -->
+    <header role="banner" class="bg-white/70 backdrop-blur-xl border-b border-white/40 shadow-sm fixed w-full top-0 z-50">
+        <div class="flex justify-between items-center w-full px-6 md:px-10 max-w-[1280px] mx-auto h-20">
+            <!-- Brand -->
+            <a href="#" class="flex items-center gap-2 hover:opacity-80 transition-opacity">
+                <img src="images/Logo_Nafoem.png" alt="Logo de Politécnico Nafoem" class="h-10 w-auto">
+                <span class="font-extrabold text-xl text-primary-container tracking-tight hidden sm:block">Politécnico Nafoem</span>
+            </a>
+            
+            <!-- Navigation Links (Desktop) -->
+            <nav role="navigation" class="hidden md:flex gap-8 items-center text-sm font-semibold">
+                <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#home">Inicio</a>
+                <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#about">Nosotros</a>
+                <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#programs">Programas</a>
+                <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#admissions">Admisiones</a>
+                <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#testimonials">Comunidad</a>
+            </nav>
+            
+            <!-- Actions -->
+            <div class="hidden md:flex items-center gap-4">
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-secondary transition-colors underline-offset-4 hover:underline" href="http://nafoem.q10academico.com/" target="_blank" rel="noopener noreferrer">Q10 Virtual</a>
+                <a class="btn-primary text-sm font-semibold px-6 py-2.5 rounded-full" href="#contact">Contáctenos</a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-on-surface p-2">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-4 flex-col gap-4 shadow-lg absolute w-full">
+            <a class="text-on-surface-variant hover:text-secondary transition-colors block py-2" href="#home">Inicio</a>
+            <a class="text-on-surface-variant hover:text-secondary transition-colors block py-2" href="#about">Nosotros</a>
+            <a class="text-on-surface-variant hover:text-secondary transition-colors block py-2" href="#programs">Programas</a>
+            <a class="text-on-surface-variant hover:text-secondary transition-colors block py-2" href="#admissions">Admisiones</a>
+            <a class="text-on-surface-variant hover:text-secondary transition-colors block py-2" href="#news">Comunidad</a>
+            <hr class="my-2 border-gray-100">
+            <a class="text-secondary font-semibold block py-2" href="http://nafoem.q10academico.com/" target="_blank">Q10 Virtual</a>
+            <a class="btn-primary text-center block w-full py-3 rounded-xl mt-2" href="#contact">Contáctenos</a>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+
+    <!-- Hero Section — full-viewport cinematic style -->
+    <section id="home" class="relative min-h-screen flex flex-col justify-end overflow-hidden">
+
+        <!-- Video Background -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="videos/Nafoem.mp4" type="video/mp4">
+        </video>
+
+        <!-- Dark gradient overlay -->
+        <div class="absolute inset-0 bg-gradient-to-b from-primary-container/40 via-primary-container/60 to-primary-container/95 z-0"></div>
+
+        <!-- Grain texture -->
+        <div class="absolute inset-0 opacity-[0.04] bg-noise z-0"></div>
+
+        <!-- Content — moved up to give the expand_more icon plenty of room -->
+        <div class="relative z-10 max-w-[1280px] mx-auto px-6 md:px-10 pb-40 pt-20 w-full">
+
+            <!-- Badge — thin, highly transparent pill -->
+            <div class="fade-in-up inline-flex items-center gap-2 bg-white/5 border border-white/20 backdrop-blur-sm text-white/80 px-4 py-1 rounded-full text-xs font-medium mb-7 tracking-wide">
+                <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-pulse flex-shrink-0"></span>
+                Inscripciones abiertas · 2026
+            </div>
+
+            <!-- Headline -->
+            <div class="fade-in-up max-w-4xl delay-100">
+                <h1 class="text-5xl sm:text-6xl md:text-7xl font-extrabold text-white leading-[1.08] tracking-tight mb-6">
+    Forma tu futuro.<br>
+    <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#85f8c4] to-[#4cd7f6]">
+        Cambia tu historia.
+    </span>
+</h1>
+                <p class="text-xl md:text-2xl text-white/75 max-w-2xl leading-relaxed mb-10">
+                    Programas técnicos laborales de alta calidad en Medellín. Formación práctica, docentes expertos y un camino directo hacia el empleo.
+                </p>
+            </div>
+
+            <!-- CTAs -->
+            <div class="fade-in-up flex flex-col sm:flex-row gap-4 mb-14 delay-200">
+                <a href="#admissions" class="inline-flex items-center justify-center gap-2 btn-primary px-8 py-3 rounded-full font-bold text-lg shadow-[0_0_30px_rgba(0,108,74,0.5)] hover:shadow-[0_0_40px_rgba(0,108,74,0.7)] transition-all">
+                    Inscribirme Ahora <span class="material-symbols-outlined text-base">arrow_forward</span>
+                </a>
+                <a href="#programs" class="inline-flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 backdrop-blur-sm text-white/90 px-8 py-3 rounded-full font-semibold text-lg transition-all">
+                    <span class="material-symbols-outlined text-base">menu_book</span> Ver Programas
+                </a>
+            </div>
+
+            <!-- Stats row — counters animated via JS -->
+            <div class="fade-in-up border-t border-white/15 pt-8 grid grid-cols-2 md:grid-cols-4 gap-8 delay-300" id="hero-stats">
+                <div>
+                    <p class="text-4xl font-extrabold text-white">
+                        <span class="stat-counter" data-target="10" data-suffix="+">0</span>
+                    </p>
+                    <p class="text-white/60 text-sm mt-1 font-medium">Programas técnicos</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-extrabold text-white">
+                        <span class="stat-counter" data-target="17" data-suffix="+">0</span>
+                    </p>
+                    <p class="text-white/60 text-sm mt-1 font-medium">Años de experiencia</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-extrabold text-white">
+                        <span class="stat-counter" data-target="2000" data-suffix="+" data-format="thousands">0</span>
+                    </p>
+                    <p class="text-white/60 text-sm mt-1 font-medium">Egresados</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-extrabold text-white">
+                        <span class="stat-counter" data-target="98" data-suffix="%">0</span>
+                    </p>
+                    <p class="text-white/60 text-sm mt-1 font-medium">Satisfacción estudiantil</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll cue — sits clearly inside the section -->
+        <a href="#features" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1 text-white/50 hover:text-white/90 transition-colors animate-bounce">
+            <span class="text-xs font-semibold tracking-widest uppercase">Explorar</span>
+            <span class="material-symbols-outlined text-2xl">expand_more</span>
+        </a>
+    </section>
+
+
+
+    <!-- Features -->
+    <section class="py-24 bg-cover bg-center bg-fixed relative bg-section" id="features">
+        <div class="absolute inset-0 bg-primary-container/55 backdrop-blur-sm"></div>
+        <div class="max-w-[1280px] mx-auto px-6 md:px-10 relative z-10">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">¿Por qué elegir el Politécnico Nafoem?</h2>
+                <p class="text-white/80 max-w-2xl mx-auto">Brindamos una experiencia educativa transformadora, diseñada para el mundo profesional moderno.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 fade-in-up group relative">
+                    <div class="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-0 bg-secondary group-hover:h-1/2 transition-all duration-300 rounded-r"></div>
+                    <div class="w-14 h-14 rounded-xl bg-primary-fixed flex items-center justify-center mb-6 text-[#131b2e]">
+                        <span class="material-symbols-outlined text-3xl" data-weight="fill">menu_book</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-container mb-3">Currículo Relevante</h3>
+                    <p class="text-on-surface-variant">Nuestros programas están diseñados para responder a las necesidades actuales del mercado.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 fade-in-up group relative delay-100">
+                    <div class="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-0 bg-secondary group-hover:h-1/2 transition-all duration-300 rounded-r"></div>
+                    <div class="w-14 h-14 rounded-xl bg-secondary-container flex items-center justify-center mb-6 text-[#00714e]">
+                        <span class="material-symbols-outlined text-3xl" data-weight="fill">commute</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-container mb-3">Ubicación Estratégica</h3>
+                    <p class="text-on-surface-variant">Disfruta de una ubicación privilegiada en el corazón de la ciudad, con fácil acceso desde distintos sectores mediante metro, tranvía, buses y taxis.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 fade-in-up group relative delay-200">
+                    <div class="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-0 bg-secondary group-hover:h-1/2 transition-all duration-300 rounded-r"></div>
+                    <div class="w-14 h-14 rounded-xl bg-tertiary-fixed flex items-center justify-center mb-6 text-[#004e5c]">
+                        <span class="material-symbols-outlined text-3xl" data-weight="fill">work</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-container mb-3">Apoyo Profesional</h3>
+                    <p class="text-on-surface-variant">Benefíciate de nuestra red de aliados y nuestro sólido enfoque en competencias laborales.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 fade-in-up group relative delay-300">
+                    <div class="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-0 bg-secondary group-hover:h-1/2 transition-all duration-300 rounded-r"></div>
+                    <div class="w-14 h-14 rounded-xl bg-[#fff3c4] flex items-center justify-center mb-6 text-[#7a5c00]">
+                        <span class="material-symbols-outlined text-3xl" data-weight="fill">workspace_premium</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-container mb-3">Acceso a Becas</h3>
+                    <p class="text-on-surface-variant">Más de 1000 becas entregadas. Pregúntanos cómo acceder a ellas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-24 bg-cover bg-center relative bg-about" id="about">
+        <div class="absolute inset-0 bg-white/75 backdrop-blur-md"></div>
+        <div class="max-w-[1280px] mx-auto px-6 md:px-10 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary-container mb-6">Nosotros</h2>
+                    <p class="text-lg text-on-surface-variant mb-8">Conoce nuestra misión, visión y compromiso con la excelencia educativa.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="glass-panel p-6 rounded-2xl border-l-4 border-l-secondary">
+                            <h3 class="text-xl font-bold text-primary-container mb-2">Nuestra Misión</h3>
+                            <p class="text-on-surface-variant">Brindar educación accesible y de alta calidad mediante programas técnicos laborales, idiomas y diplomados para el trabajo y desarrollo humano.</p>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl border-l-4 border-l-primary-fixed">
+                            <h3 class="text-xl font-bold text-primary-container mb-2">Nuestra Visión</h3>
+                            <p class="text-on-surface-variant">Ser reconocidos por nuestra calidad educativa y formación integral, vinculando aprendices con el sector empresarial para promover el empleo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in-up relative delay-200">
+                    <div class="glass-panel p-8 rounded-3xl bg-primary-container text-white shadow-2xl">
+                        <h3 class="text-2xl font-bold mb-6 text-secondary-fixed">Nuestras Fortalezas</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="fa-solid fa-check text-secondary-fixed"></i>
+                                </div>
+                                <span class="text-lg">Formación para el Trabajo y Desarrollo Humano</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="fa-solid fa-check text-secondary-fixed"></i>
+                                </div>
+                                <span class="text-lg">Vinculación con el Sector Empresarial</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="fa-solid fa-check text-secondary-fixed"></i>
+                                </div>
+                                <span class="text-lg">Calidad Educativa y Formación Integral</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="fa-solid fa-check text-secondary-fixed"></i>
+                                </div>
+                                <span class="text-lg">Certificación de calidad y convenio SENA </span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="py-24 bg-surface" id="programs">
+        <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-container mb-4">Nuestros Programas</h2>
+                <p class="text-on-surface-variant max-w-2xl mx-auto">Explora nuestra amplia oferta de programas técnicos laborales e idiomas diseñados para tu éxito profesional.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Generación de Programas -->
+                <script>
+                    const programs = [
+                        { id: 'recursos-humanos', icon: 'fa-users', title: 'Auxiliar de Recurso Humano y Riesgo Laboral', desc: 'Desarrolla competencias en contratación, gestión de personal y nómina.' },
+                        { id: 'turismo', icon: 'fa-plane-departure', title: 'Organización y Comercialización Turística', desc: 'Domina el diseño de paquetes turísticos, técnicas de reserva y ventas.' },
+                        { id: 'contable', icon: 'fa-calculator', title: 'Auxiliar Contable y Financiero', desc: 'Capacítate en procesos contables y elaboración de informes financieros.' },
+                        { id: 'administrativo', icon: 'fa-folder-open', title: 'Auxiliar Administrativo', desc: 'Gestiona documentación, correspondencia y reuniones administrativas.' },
+                        { id: 'primera-infancia', icon: 'fa-child-reaching', title: 'Auxiliar de Educación para Primera Infancia', desc: 'Acompaña el desarrollo infantil, promoviendo la salud y lectura.' },
+                        { id: 'ventas', icon: 'fa-store', title: 'Agente de Ventas', desc: 'Adquiere habilidades en servicio al cliente y estrategias de mercadeo.' },
+                        { id: 'judicial', icon: 'fa-magnifying-glass-chart', title: 'Investigador Judicial', desc: 'Inspección del lugar de los hechos, grafología y criminalística.' },
+                        { id: 'logistica', icon: 'fa-boxes-stacked', title: 'Auxiliar de Logística', desc: 'Domina procesos de almacenamiento, despacho y recepción de mercancías.' },
+                        { id: 'sistemas', icon: 'fa-computer', title: 'Auxiliar en Sistemas Informáticos', desc: 'Especialízate en arquitectura, mantenimiento de equipos y software.' },
+                        { id: 'ingles', icon: 'fa-language', title: 'Inglés M.C.E.R.', desc: 'Construye tus habilidades comunicativas (A1, A2, B1, B2) en inglés.' }
+                    ];
+                    
+                    document.write(programs.map((p, i) => `
+                        <div class="glass-panel rounded-2xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 fade-in-up flex flex-col h-full group cursor-pointer program-card overflow-hidden" data-program-id="${p.id}" style="transition-delay: ${i * 0.05}s">
+                            <div class="h-40 bg-cover bg-center relative" style="background-image: url('images/card${String(i + 1).padStart(2, '0')}.webp');">
+                                <div class="absolute inset-0 bg-gradient-to-b from-primary-container/40 via-primary-container/60 to-primary-container/95 group-hover:opacity-10 transition-all duration-500"></div>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div class="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center text-white border border-white/30 shadow-lg group-hover:scale-110 transition-transform">
+                                        <i class="fa-solid ${p.icon} text-2xl"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-6 flex flex-col flex-grow">
+                                <h3 class="text-lg font-bold text-primary-container mb-2">${p.title}</h3>
+                                <p class="text-on-surface-variant text-sm mb-6 flex-grow">${p.desc}</p>
+                                <span class="text-secondary font-semibold text-sm inline-flex items-center gap-1 group-hover:gap-2 transition-all">Ver detalles <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    `).join(''));
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section class="py-24 bg-cover bg-center bg-fixed relative bg-section" id="admissions">
+        <div class="absolute inset-0 bg-primary-container/55 backdrop-blur-sm"></div>
+        <div class="max-w-[1280px] mx-auto px-6 md:px-10 relative z-10">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Admisiones</h2>
+                <p class="text-white/80 max-w-2xl mx-auto">Tu camino hacia el éxito comienza aquí. Sigue nuestro proceso de matrícula paso a paso.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Scroll-animated Steps -->
+                <div class="space-y-6" id="admissions-timeline">
+                    <div class="admission-step opacity-0 -translate-x-16 transition-all duration-700 ease-out flex items-start gap-5" data-step="0">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-bold text-lg shadow-lg ring-4 ring-secondary/30">1</div>
+                        <div class="glass-panel p-5 rounded-2xl flex-1">
+                            <h3 class="font-bold text-primary-container text-lg mb-1">Diligenciar el Formulario</h3>
+                            <p class="text-on-surface-variant text-sm">Completa el formulario de aplicación en línea o presencialmente.</p>
+                        </div>
+                    </div>
+                    <div class="admission-step opacity-0 -translate-x-16 transition-all duration-700 ease-out flex items-start gap-5" data-step="1">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-bold text-lg shadow-lg ring-4 ring-secondary/30">2</div>
+                        <div class="glass-panel p-5 rounded-2xl flex-1">
+                            <h3 class="font-bold text-primary-container text-lg mb-1">Entrega de Documentos</h3>
+                            <p class="text-on-surface-variant text-sm">Fotos, fotocopia de identidad y certificado de notas o acta de grado.</p>
+                        </div>
+                    </div>
+                    <div class="admission-step opacity-0 -translate-x-16 transition-all duration-700 ease-out flex items-start gap-5" data-step="2">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-bold text-lg shadow-lg ring-4 ring-secondary/30">3</div>
+                        <div class="glass-panel p-5 rounded-2xl flex-1">
+                            <h3 class="font-bold text-primary-container text-lg mb-1">Entrevista</h3>
+                            <p class="text-on-surface-variant text-sm">Asiste a la entrevista con nuestro equipo de admisiones.</p>
+                        </div>
+                    </div>
+                    <div class="admission-step opacity-0 -translate-x-16 transition-all duration-700 ease-out flex items-start gap-5" data-step="3">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-bold text-lg shadow-lg ring-4 ring-secondary/30">4</div>
+                        <div class="glass-panel p-5 rounded-2xl flex-1">
+                            <h3 class="font-bold text-primary-container text-lg mb-1">Matrícula</h3>
+                            <p class="text-on-surface-variant text-sm">Realiza el pago y finaliza tu registro oficial.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Box -->
+                <div class="fade-in-up">
+                    <div class="glass-panel p-10 rounded-3xl text-center">
+                        <span class="material-symbols-outlined text-6xl text-secondary mb-4 block">school</span>
+                        <h3 class="text-2xl font-bold text-primary-container mb-3">¡Comienza tu futuro hoy!</h3>
+                        <p class="text-on-surface-variant mb-8">Completa tu pre-inscripción en línea y uno de nuestros asesores se comunicará contigo a la brevedad.</p>
+                        <a href="https://nafoem.q10.com/Preinscripcion" target="_blank" rel="noopener noreferrer" class="btn-primary px-10 py-4 rounded-full font-bold text-lg inline-flex items-center gap-2 shadow-xl w-full justify-center">
+                            <i class="fa-solid fa-pen-to-square"></i> Formulario de Pre-Inscripción
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-cover bg-center relative bg-about" id="testimonials">
+        <div class="absolute inset-0 bg-white/75 backdrop-blur-md"></div>
+        <div class="max-w-[1280px] mx-auto px-6 md:px-10 relative z-10">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-container mb-4">Lo que dicen nuestros estudiantes</h2>
+                <p class="text-on-surface-variant max-w-2xl mx-auto">Historias reales de personas que transformaron su futuro con el Politécnico Nafoem.</p>
+            </div>
+
+            <!-- Carousel -->
+            <div class="relative" id="testimonial-carousel">
+                <div class="overflow-hidden">
+                    <div id="testimonial-track" class="flex transition-transform duration-500 ease-in-out">
+
+                        <!-- Testimonio 1 -->
+                        <div class="min-w-full px-4">
+                            <div class="glass-panel rounded-3xl p-8 md:p-12 max-w-3xl mx-auto text-center">
+                                <div class="w-20 h-20 rounded-full mx-auto mb-6 flex items-center justify-center overflow-hidden shadow-lg border-4 border-secondary/30">
+                                    <img src="images/student01.webp" alt="Verónica Baena" class="w-full h-full object-cover">
+                                </div>
+                                <blockquote class="text-lg md:text-xl text-on-surface-variant italic mb-6 leading-relaxed">
+                                    &ldquo;Considero que el Politécnico brinda oportunidades valiosas para el aprendizaje y la formación profesional. Destaco el acompañamiento de los docentes, la disposición para resolver inquietudes y el esfuerzo de la institución por ofrecer una educación de calidad.&rdquo;
+                                </blockquote>
+                                <p class="font-bold text-primary-container text-lg">Verónica Baena</p>
+                                <span class="text-secondary text-sm font-semibold">Estudiante &mdash; Auxiliar de Educación para la Primera Infancia</span>
+                            </div>
+                        </div>
+
+                        <!-- Testimonio 2 -->
+                        <div class="min-w-full px-4">
+                            <div class="glass-panel rounded-3xl p-8 md:p-12 max-w-3xl mx-auto text-center">
+                                <div class="w-20 h-20 rounded-full mx-auto mb-6 flex items-center justify-center overflow-hidden shadow-lg border-4 border-secondary/30">
+                                    <img src="images/student02.webp" alt="Pilar Zapata" class="w-full h-full object-cover">
+                                </div>
+                                <blockquote class="text-lg md:text-xl text-on-surface-variant italic mb-6 leading-relaxed">
+                                    &ldquo;Me siento muy feliz de ser estudiante de el Politécnico NAFOEM, en el he podido adquirir muchos conocimientos que me ayudarán en mi vida profesional, ademas me siento muy agradecida por el privilegio que me dan de salir graduada con experiencia laboral.&rdquo;
+                                </blockquote>
+                                <p class="font-bold text-primary-container text-lg">Pilar Zapata</p>
+                                <span class="text-secondary text-sm font-semibold">Estudiante &mdash; Auxiliar Contable y Financiero</span>
+                            </div>
+                        </div>
+
+                        <!-- Testimonio 3 -->
+                        <div class="min-w-full px-4">
+                            <div class="glass-panel rounded-3xl p-8 md:p-12 max-w-3xl mx-auto text-center">
+                                <div class="w-20 h-20 rounded-full mx-auto mb-6 flex items-center justify-center overflow-hidden shadow-lg border-4 border-secondary/30">
+                                    <img src="images/student03.webp" alt="Maria Cano" class="w-full h-full object-cover">
+                                </div>
+                                <blockquote class="text-lg md:text-xl text-on-surface-variant italic mb-6 leading-relaxed">
+                                    &ldquo;Me siento muy orgullosa de hacer parte del Politecnico NAFOEM, en el que he podido adquirir muchísimos conocimientos y habilidades para mi Futuro profesional.&rdquo;
+                                </blockquote>
+                                <p class="font-bold text-primary-container text-lg">Maria Cano</p>
+                                <span class="text-secondary text-sm font-semibold">Estudiante &mdash; Auxiliar de Talento Humano y Riesgo Laboral</span>
+                            </div>
+                        </div>
+
+                        <!-- Testimonio 4 -->
+                        <div class="min-w-full px-4">
+                            <div class="glass-panel rounded-3xl p-8 md:p-12 max-w-3xl mx-auto text-center">
+                                <div class="w-20 h-20 rounded-full mx-auto mb-6 flex items-center justify-center overflow-hidden shadow-lg border-4 border-secondary/30">
+                                    <img src="images/student04.webp" alt="Julián Monsalve Muñoz" class="w-full h-full object-cover">
+                                </div>
+                                <blockquote class="text-lg md:text-xl text-on-surface-variant italic mb-6 leading-relaxed">
+                                    &ldquo;Escogí una Técnica Administrativa en el Politécnico NAFOEM porque es práctica, rápida y tiene salida laboral. En NAFOEM aprendo con software real y horarios flexibles.&rdquo;
+                                </blockquote>
+                                <p class="font-bold text-primary-container text-lg">Julián Monsalve Muñoz</p>
+                                <span class="text-secondary text-sm font-semibold">Estudiante &mdash; Auxiliar Administrativo</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <button id="carousel-prev" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 md:-translate-x-6 w-12 h-12 rounded-full bg-white shadow-lg flex items-center justify-center text-primary-container hover:bg-secondary hover:text-white transition-all z-10">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button id="carousel-next" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 md:translate-x-6 w-12 h-12 rounded-full bg-white shadow-lg flex items-center justify-center text-primary-container hover:bg-secondary hover:text-white transition-all z-10">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <!-- Dots -->
+                <div class="flex justify-center gap-2 mt-8" id="carousel-dots">
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-secondary transition-all" data-index="0"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition-all" data-index="1"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition-all" data-index="2"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition-all" data-index="3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="py-24 bg-white" id="contact">
+        <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary-container mb-4">Envíanos un Mensaje</h2>
+                    <p class="text-on-surface-variant mb-8">Estamos aquí para responder tus preguntas. Escríbenos directamente o usa el formulario seguro.</p>
+                    
+                    <form id="contactForm" class="glass-panel p-8 rounded-2xl space-y-6 shadow-sm border border-gray-100">
+                        <div>
+                            <label class="block text-sm font-semibold text-primary-container mb-2">Nombre Completo</label>
+                            <input type="text" name="name" required class="input-glow w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-primary-container mb-2">Correo Electrónico</label>
+                            <input type="email" name="email" required class="input-glow w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-primary-container mb-2">Departamento</label>
+                            <select name="department" required class="input-glow w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all bg-white">
+                                <option value="" disabled selected>Selecciona el área a contactar</option>
+                                <option value="coordinacion@politecniconafoem.edu.co">Coordinación Académica</option>
+                                <option value="secretaria@politecniconafoem.edu.co">Secretaría</option>
+                                <option value="mercadeo@politecniconafoem.edu.co">Mercadeo</option>
+                                <option value="rectoria@politecniconafoem.edu.co">Rectoría</option>
+                                <option value="practicaempresarial@politecniconafoem.edu.co">Práctica Empresarial</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-primary-container mb-2">Mensaje</label>
+                            <textarea name="message" rows="4" required class="input-glow w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full py-4 rounded-xl font-bold text-lg shadow-lg">Enviar Mensaje</button>
+                    </form>
+                </div>
+                
+                <div class="fade-in-up delay-200">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary-container mb-8">Información de Contacto</h2>
+                    <div class="space-y-5 mb-10">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-surface flex items-center justify-center flex-shrink-0 text-secondary shadow-sm">
+                                <i class="fa-solid fa-location-dot text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-primary-container text-lg">Visítanos</h4>
+                                <p class="text-on-surface-variant">Carrera 45 (El Palo), Nro. 49-51<br>Medellín</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-surface flex items-center justify-center flex-shrink-0 text-secondary shadow-sm">
+                                <i class="fa-solid fa-phone text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-primary-container text-lg">Llámanos</h4>
+                                <p class="text-on-surface-variant">+57 604 444 6110 / 312 6784034<br>Lun-Vie, 8am-5pm</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-surface flex items-center justify-center flex-shrink-0 text-secondary shadow-sm">
+                                <i class="fa-solid fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-primary-container text-lg">Escríbenos</h4>
+                                <ul class="text-on-surface-variant text-sm space-y-1 mt-1">
+                                    <li><a href="mailto:coordinacion@politecniconafoem.edu.co" class="hover:text-secondary transition-colors">coordinacion@politecniconafoem.edu.co</a></li>
+                                    <li><a href="mailto:secretaria@politecniconafoem.edu.co" class="hover:text-secondary transition-colors">secretaria@politecniconafoem.edu.co</a></li>
+                                    <li><a href="mailto:mercadeo@politecniconafoem.edu.co" class="hover:text-secondary transition-colors">mercadeo@politecniconafoem.edu.co</a></li>
+                                    <li><a href="mailto:rectoria@politecniconafoem.edu.co" class="hover:text-secondary transition-colors">rectoria@politecniconafoem.edu.co</a></li>
+                                    <li><a href="mailto:practicaempresarial@politecniconafoem.edu.co" class="hover:text-secondary transition-colors">practicaempresarial@politecniconafoem.edu.co</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- OpenStreetMap via Leaflet (no API key needed) -->
+                    <div class="rounded-2xl overflow-hidden shadow-sm h-64 border border-gray-200" id="map"></div>
+                    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+                    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+                    <script>
+                        (function() {
+                            const map = L.map('map', { zoomControl: true, scrollWheelZoom: false }).setView([6.2473, -75.5662], 16);
+                            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+                            }).addTo(map);
+                            const icon = L.divIcon({ className: '', html: '<div style="background:#006c4a;color:white;border-radius:50% 50% 50% 0;width:32px;height:32px;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center;"><i class="fa-solid fa-school" style="transform:rotate(45deg);font-size:14px;"></i></div>', iconSize:[32,32], iconAnchor:[16,32] });
+                            L.marker([6.2473, -75.5662], { icon }).addTo(map).bindPopup('<b>Politécnico Nafoem</b><br>Carrera 45 No. 49-51, Medellín').openPopup();
+                        })();
+                    </script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo" class="bg-primary-container text-white/80 py-12">
+        <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <img src="images/Logo_Nafoem.png" alt="Logo de Politécnico Nafoem" class="h-12 w-auto mb-4 grayscale brightness-200">
+                    <p class="text-sm">Aviso legal: Controlado y Vigilado por la Secretaría de Educación de Medellín. No conduce a título profesional. Politécnico Nacional de Formación Empresarial -NAFOEM</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#about" class="hover:text-white transition-colors">Nosotros</a></li>
+                        <li><a href="#programs" class="hover:text-white transition-colors">Nuestros Programas</a></li>
+                        <li><a href="#admissions" class="hover:text-white transition-colors">Admisiones</a></li>
+                        <li><a href="documents/Politica_NAFOEM.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Descarga la Política de Protección de datos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Síguenos</h4>
+                    <div class="flex gap-4">
+                        <a href="https://www.facebook.com/POLITECNICONAFOEM/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-white transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/nafoemformacionmedellin/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@politecnico.nafoem?lang=es" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-white transition-colors"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/channel/UCOMrrHKxUlNxcJOjokO0Meg" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-white transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 text-center text-sm flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 Politécnico Nafoem. Todos los derechos reservados.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white">Política de Privacidad</a>
+                    <a href="#" class="hover:text-white">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://api.whatsapp.com/send/?phone=573126784034&text=Hola,%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20programas.&type=phone_number&app_absent=0" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-[0_4px_14px_rgba(37,211,102,0.4)] hover:scale-110 transition-transform z-40">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Modal para Programas -->
+    <div id="program-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4">
+        <!-- Backdrop -->
+        <div id="modal-backdrop" class="absolute inset-0 bg-primary-container/60 backdrop-blur-sm transition-opacity opacity-0 cursor-pointer"></div>
+        <!-- Modal Content -->
+        <div id="modal-content" class="glass-panel-floating bg-white/95 w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 md:p-10 relative z-10 transform scale-95 transition-all opacity-0 shadow-[0_20px_50px_rgba(0,0,0,0.3)] border border-white/50">
+            <button id="modal-close" class="absolute top-4 right-4 md:top-6 md:right-6 w-10 h-10 bg-surface rounded-full flex items-center justify-center hover:bg-error hover:text-white transition-colors text-on-surface-variant shadow-sm z-20">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            
+            <img src="images/Logo_Nafoem.png" alt="Politécnico Nafoem Logo" class="h-10 w-auto mb-4">
+            <h2 id="modal-title" class="text-2xl md:text-3xl font-extrabold text-primary-container mb-6 pr-12 text-gradient">Título del Programa</h2>
+            
+            <div class="space-y-6">
+                <div class="glass-panel p-6 rounded-2xl bg-surface/50 border border-secondary/10 hover:border-secondary/30 transition-colors">
+                    <h3 class="text-lg md:text-xl font-bold text-primary-container mb-4 flex items-center gap-2"><i class="fa-solid fa-user-tie text-primary-container/70"></i> Perfil Ocupacional</h3>
+                    <ul id="modal-profile" class="space-y-3 text-primary-container/80 list-none text-sm md:text-base">
+                        <!-- Perfil dinámico -->
+                    </ul>
+                </div>
+                
+                <div class="glass-panel p-6 rounded-2xl bg-surface/50 border border-secondary/10 hover:border-secondary/30 transition-colors">
+                    <h3 class="text-lg md:text-xl font-bold text-primary-container mb-4 flex items-center gap-2"><i class="fa-solid fa-clipboard-check text-primary-container/70"></i> Requisitos de Ingreso</h3>
+                    <ul id="modal-requirements" class="space-y-3 text-primary-container/80 list-none text-sm md:text-base">
+                        <!-- Requisitos dinámicos -->
+                    </ul>
+                </div>
+                
+                <div class="glass-panel p-6 rounded-2xl bg-surface/50 border border-secondary/10 hover:border-secondary/30 transition-colors">
+                    <h3 id="modal-modules-title" class="text-lg md:text-xl font-bold text-primary-container mb-4 flex items-center gap-2"><i class="fa-solid fa-book text-primary-container/70"></i> Módulos del Programa</h3>
+                    <ul id="modal-modules" class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-2 text-primary-container/80 list-inside list-disc text-sm md:text-base marker:text-primary-container/60">
+                        <!-- Módulos dinámicos -->
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-6 border-t border-gray-100 flex justify-center md:justify-end">
+                <a href="https://nafoem.q10.com/Preinscripcion" target="_blank" rel="noopener noreferrer" class="btn-primary w-full md:w-auto px-10 py-4 rounded-full font-bold text-lg inline-flex items-center justify-center gap-2 shadow-lg">
+                    ¡Inscríbete Ahora! <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+        <!-- Main JS Application -->
+    <script src="js/app.js"></script>
+</body>
+</html>
